@@ -8,9 +8,9 @@ CopyBots Snapper is a local-first Chrome extension for screenshots, webpage cont
 
 ## Version 2.0.2 — Release candidate
 
-The rebuilt extension has completed its developer acceptance tests and owner manual testing of installation and auto-scroll video. Public distribution is pending final package, licensing and branding approval.
+The rebuilt extension has completed its developer acceptance tests and owner manual testing of installation and auto-scroll video. The owner-approved license and final branding are in place; publication of the downloadable release and complete source tree is pending.
 
-**Downloads are not available yet.** The official installation package and source will be published here after approval. This repository currently serves as the product announcement and release information page.
+**Download the official installation package from [GitHub Releases](https://github.com/Copybots-Dev/CopyBots-Snapper/releases) once v2.0.2 is published.** The complete source tree is being prepared for import.
 
 ## Capture Studio
 
