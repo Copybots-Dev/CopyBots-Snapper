@@ -1,0 +1,2 @@
+fa637c7a302b9a32bd617b3b61d801f3ff19891e1c4cb7452eb69e4810bcab88  CopyBots-Snapper-v2.0.2.zip
+93a8d635e46ddc02dc84684bb0b52fa858b8a35ac62ba1a05b06df66ffbcfa3a  CopyBots-Snapper-v2.0.2-source.zip
