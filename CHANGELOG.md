@@ -19,7 +19,7 @@ All notable changes to CopyBots Snapper.
 - PNG/JPEG/WebP screenshot conversion and scaling for visible, full-page, area, delayed and frameless captures.
 - Sanitized HTML export and metadata controls; Markdown/TXT export.
 - Bounded saved-preview cache (10 sets / 7 days) so IndexedDB does not grow without limit; downloaded files/history remain.
-- Public release documents: LICENSE (draft), TRADEMARKS, PRIVACY, THIRD-PARTY-NOTICES, INSTALLATION, USER-GUIDE, TROUBLESHOOTING, SECURITY, CONTRIBUTING, ROADMAP, RELEASE-NOTES and GitHub issue templates.
+- Public release documents: LICENSE (owner-approved), TRADEMARKS, PRIVACY, THIRD-PARTY-NOTICES, INSTALLATION, USER-GUIDE, TROUBLESHOOTING, SECURITY, CONTRIBUTING, ROADMAP, RELEASE-NOTES and GitHub issue templates.
 
 ### Changed
 - Version 2.0.2 across manifest, popup, side panel, Studio, settings, preview, docs and package metadata.
@@ -44,7 +44,7 @@ All notable changes to CopyBots Snapper.
 - 31 unit tests and static package verification.
 
 ### Known gaps
-- 2/3-minute automatic stops, 1440p/4K, 24 fps, MP4 60 fps, Save As, interrupted-download retry and restart-during-save not fully automated.
+- 2/3-minute automatic stops, 1440p/4K, 24 fps, MP4 60 fps, Save As and some recovery scenarios not fully automated; specific interrupted-download retry and worker-restart-during-save scenarios passed.
 - Microphone, screen/window picker, webcam, PDF/DOCX/JSON and cloud sync not implemented.
 - OS toolbar-icon automation and branded-Chrome recording engine not automated; manual standard Chrome install/popup verified.
 
