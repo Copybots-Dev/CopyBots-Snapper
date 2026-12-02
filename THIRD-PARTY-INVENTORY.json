@@ -1,0 +1,27 @@
+{
+  "generated_for": "CopyBots Snapper v2.0.2",
+  "components": [
+    {
+      "name": "@breezystack/lamejs",
+      "version": "1.2.7",
+      "purpose": "Local MP3 encoding in the offscreen document",
+      "license": "LGPL-3.0",
+      "license_texts": [
+        "vendor/lamejs/LICENSE-LGPL-3.0.txt",
+        "vendor/lamejs/LICENSE-GPL-3.0.txt",
+        "vendor/lamejs/LICENSE"
+      ],
+      "upstream_repository": "https://github.com/gideonstele/lamejs",
+      "source_commit": "1fb0ef5fa177413107e2e107d054a9b994e3f79c",
+      "source_archive_sha256": "af8f08f0ff9a13777f2ffff737b48e40019b53a4b21db270dd62e829574e2b83",
+      "bundled_runtime_file": "vendor/lamejs/dist/lamejs.iife.js",
+      "bundled_runtime_sha256": "0be202ec162aa3042d5c5c4e6288ad326cff8cec7312c2894a0a91ad2f9aeda1",
+      "complete_source_included": true,
+      "source_directory": "vendor/lamejs/source/",
+      "build_instructions": "vendor/lamejs/SOURCE.md",
+      "modification": "None; upstream IIFE used unmodified"
+    }
+  ],
+  "no_other_runtime_dependencies": true,
+  "notes": "Chrome and Chromium APIs are platform APIs, not bundled components. SVG icons, robot mascot, laser artwork and Audio Capture cover are CopyBots brand assets. Full license texts are included; this inventory is not legal advice."
+}

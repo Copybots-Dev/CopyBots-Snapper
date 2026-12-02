@@ -1,0 +1,73 @@
+{
+  "manifest_version": 3,
+  "name": "CopyBots Snapper",
+  "version": "2.0.2",
+  "minimum_chrome_version": "116",
+  "description": "Capture screenshots and page text, and record real tab audio or video that keeps recording after the popup closes.",
+  "icons": {
+    "16": "assets/extension-icons/icon-16.png",
+    "32": "assets/extension-icons/icon-32.png",
+    "48": "assets/extension-icons/icon-48.png",
+    "128": "assets/extension-icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "CopyBots Snapper",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/extension-icons/icon-16.png",
+      "32": "assets/extension-icons/icon-32.png",
+      "48": "assets/extension-icons/icon-48.png",
+      "128": "assets/extension-icons/icon-128.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "scripting",
+    "downloads",
+    "storage",
+    "tabCapture",
+    "offscreen",
+    "clipboardWrite",
+    "sidePanel"
+  ],
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+X"
+      }
+    },
+    "capture-visible": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Capture the visible area of the current tab"
+    },
+    "toggle-audio-recording": {
+      "suggested_key": {
+        "default": "Alt+Shift+A"
+      },
+      "description": "Start or stop tab-audio recording"
+    },
+    "open-studio": {
+      "suggested_key": {
+        "default": "Alt+Shift+O"
+      },
+      "description": "Open the CopyBots Snapper Studio"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
+

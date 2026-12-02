@@ -59,7 +59,7 @@ The release candidate is designed for local processing: no accounts, telemetry, 
 
 Once published, the installable ZIP will be available under [GitHub Releases](https://github.com/Copybots-Dev/CopyBots-Snapper/releases). Extract the ZIP to a permanent folder, open `chrome://extensions`, enable Developer mode and select **Load unpacked**. A Chrome Web Store listing is not currently announced.
 
-The intended distribution model is source-available freeware, not OSI-approved open source. Final license and branding notices will accompany the approved release. The bundled MP3 encoder is separately licensed under LGPL-3.0.
+The distribution model is **source-available freeware**, not OSI-approved open source, under the owner-approved **CopyBots Free Distribution & Brand Protection License v1.0** in this repository. Free personal and internal business use, inspection, modification and free rebranded redistribution are permitted; commercial resale of the software is prohibited. Copyright is owned by CopyBots; no registered trademark is claimed. The bundled MP3 encoder is separately licensed under LGPL-3.0 with complete corresponding source. Output files you lawfully create may be used commercially. See [LICENSE](LICENSE) and [TRADEMARKS.md](TRADEMARKS.md).
 
 ## Support
 

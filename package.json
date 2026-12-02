@@ -1,0 +1,11 @@
+{
+  "name": "copybots-snapper",
+  "version": "2.0.2",
+  "private": true,
+  "type": "module",
+  "description": "CopyBots Snapper — local-first Chrome capture and recording extension",
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/*.test.js",
+    "verify": "node tools/verify-extension.mjs"
+  }
+}

@@ -1,0 +1,30 @@
+# Browser/test artifacts (never commit)
+.chrome-profile*/
+.chrome-for-testing/
+.edge-profile*/
+CFTProfile*/
+ChromeManualProfile/
+.npm-cache/
+node_modules/
+__pycache__/
+*.pyc
+
+# Local test output and recordings
+test-output/
+downloads/
+*.webm.tmp
+
+# Development-only backups/reference captures
+_backup/
+reference/
+
+# Release archives are GitHub release assets, not source-tree substitutes
+CopyBots-Snapper-v*.zip
+SHA256SUMS.txt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

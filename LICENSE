@@ -1,0 +1,66 @@
+# CopyBots Free Distribution & Brand Protection License v1.0
+
+**Owner-approved for CopyBots Snapper v2.0.2. Not an OSI-approved open-source license.**
+
+Copyright © 2026 CopyBots. All rights reserved.
+
+The copyright owner has confirmed Copyright ownership of CopyBots and approved these source-available freeware terms. Copyright in owner-supplied CopyBots brand artwork is included in that confirmation. No independent legal review is claimed; this license is not legal advice.
+
+This is a custom source-available freeware license. It is **not** an OSI-approved open-source license, and it is not MIT, Apache, GPL, or any other license that permits commercial resale. By downloading, using, copying, modifying, or distributing the software, you agree to these terms.
+
+## 1. Definitions
+
+- **Software** means the CopyBots Snapper extension source code, object code, documentation, and accompanying files, excluding the CopyBots names, logos, mascot, and brand artwork as described in Section 6.
+- **Official Distribution** means a distribution published by CopyBots or an authorized representative.
+- **Modified Version** means any version of the Software that changes, removes, adds to, or otherwise alters the Software.
+- **Free** means without charge, payment, subscription, donation requirement, advertising consideration, or other commercial exchange.
+
+## 2. Permission to use
+
+Subject to this license, everyone may download and use the Software **free of charge** for personal and internal business purposes. You may inspect the source code and modify it for your own use.
+
+## 3. Redistribution
+
+You may redistribute the **original, unmodified** Software for free, provided all copyright, license, attribution, and notice files remain intact and the distribution is not presented as a different official product.
+
+You may distribute a **Modified Version** for free only if it is **rebranded** as required by Section 6 and all original copyright and attribution notices remain intact. You must clearly identify your changes and must not imply that CopyBots endorses, sponsors, certifies, or supports your Modified Version.
+
+## 4. Prohibited commercial use
+
+You may not sell, license, rent, lease, sublicense, or otherwise charge for the Software or any Modified Version. You may not charge for access to the Software, place it behind a paid membership or paywall, bundle it into a paid distribution, or use it as an inducement to purchase another product in a way that circumvents this restriction. You may not operate a paid conversion, hosting, or support service whose primary value is the Software itself without separate written permission from CopyBots.
+
+## 5. Attribution and notices
+
+You must retain this license, all copyright notices, the third-party notices, and all author attribution in source and binary distributions. You may add your own notices for your modifications, but you may not remove or obscure the original notices.
+
+## 6. Brand and trademark exclusion
+
+The names **CopyBots**, **CopyBots Snapper**, the CopyBots logo, robot mascot, laser header artwork, and associated brand assets are **not** licensed for reuse in Modified Versions. Modified distributions must use a different product name and a different logo, and must not use CopyBots branding in a way that suggests affiliation or endorsement. Factual attribution in copyright notices is permitted. Nothing in this license grants any trademark rights. See `TRADEMARKS.md`.
+
+## 7. No endorsement
+
+No Modified Version may state or imply that it is official, endorsed, sponsored, certified, or supported by CopyBots. You are solely responsible for your modifications and their distribution.
+
+## 8. No warranty
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. COPYBOTS DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, SECURE, OR SUITABLE FOR ANY PARTICULAR PURPOSE. YOU USE THE SOFTWARE AT YOUR OWN RISK.
+
+## 9. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, COPYBOTS AND ITS CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, RECORDINGS, PROFITS, REVENUE, BUSINESS, OR GOODWILL, ARISING OUT OF OR RELATED TO THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. WHERE LIABILITY CANNOT BE EXCLUDED, COPYBOTS’S TOTAL AGGREGATE LIABILITY SHALL NOT EXCEED THE AMOUNT PAID FOR THE SOFTWARE, WHICH IS ZERO.
+
+## 10. Termination
+
+This license terminates automatically if you violate its terms. On termination, you must stop distributing the Software and destroy copies you are not otherwise entitled to retain. Sections 5–9 survive termination.
+
+## 11. Third-party components
+
+Third-party components are governed by their own licenses, identified in `THIRD-PARTY-NOTICES.md`. This license does not relicense those components or grant rights broader than their own licenses permit. If this license conflicts with a third-party license for that component, the third-party license controls for that component.
+
+## 12. Output media and user content
+
+Screenshots, page-text exports, audio recordings, video recordings and other files that you create with the Software are your content, not a redistribution of the Software. The restrictions in this license on selling or redistributing the Software do not restrict your use of those output files. You may use, publish, license or commercially use your own output files for any lawful purpose, subject to your rights and obligations in the captured content (copyright, privacy, confidentiality, website terms and applicable law). CopyBots does not acquire ownership of your recordings or exports. This section does not grant rights to the Software's code, trademarks or brand artwork.
+
+## 13. Status and interpretation
+
+This is the owner-approved license for the v2.0.2 source-available freeware release. It is not an OSI-approved open-source license. The owner has confirmed Copyright ownership of CopyBots and approved these distribution terms; no independent legal review is claimed or implied. No trademark registration is claimed, and no registration or trademark symbol is used in the product branding. If any term is unenforceable, the remaining terms continue to apply to the maximum extent permitted by law.
