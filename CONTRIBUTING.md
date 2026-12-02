@@ -1,6 +1,6 @@
 # Contributing
 
-CopyBots Snapper is source-available freeware under the draft CopyBots Free Distribution & Brand Protection License. Contributions are welcome, but the project is **not** an OSI open-source project and commercial redistribution is prohibited.
+CopyBots Snapper is source-available freeware under the owner-approved CopyBots Free Distribution & Brand Protection License. Contributions are welcome, but the project is **not** an OSI open-source project and commercial redistribution is prohibited.
 
 ## Before contributing
 
