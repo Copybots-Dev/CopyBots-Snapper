@@ -1,88 +1,71 @@
-# CopyBots® Snapper
+# CopyBots Snapper
 
-### Professional Browser Capture & Recording Studio
+### Browser Capture & Recording Studio
 
 **CAPTURE. RECORD. CREATE.**
 
-CopyBots® Snapper is a next-generation Chrome extension designed to transform your browser into a powerful multimedia capture, recording and content extraction studio.
+CopyBots Snapper is a local-first Chrome extension for screenshots, webpage content extraction, digital tab audio and video recording. Designed for creators, developers, researchers and productivity professionals, it brings three synchronized interfaces together in one capture studio.
 
-Featuring a premium futuristic interface, intelligent file management and local multimedia processing, CopyBots® Snapper is being developed for content creators, music producers, software developers, researchers and productivity professionals.
+## Version 2.0.2 — Release candidate
 
-## Version 2.0.0
+The rebuilt extension has completed its developer acceptance tests and owner manual testing of installation and auto-scroll video. Public distribution is pending final package, licensing and branding approval.
 
-**Currently in development — Coming Soon**
+**Downloads are not available yet.** The official installation package and source will be published here after approval. This repository currently serves as the product announcement and release information page.
 
-## Planned Features
+## Capture Studio
 
-### Screenshot & Capture Studio
+- Visible, area, delayed and full-page screenshots in PNG, JPEG or WebP.
+- Interactive element selection and Hide After First Screen to prevent repeated sticky headers during full-page captures.
+- Readable webpage extraction to TXT, Markdown and sanitized HTML, plus clipboard copying.
+- Frameless browser popup mode and configurable screenshot scaling.
 
-- Visible-area screenshots
-- Full-page screenshot capture
-- Delayed screenshots
-- Interactive element hiding
-- Region-based capture
-- Frameless browser windows
-- Intelligent webpage content extraction
-- TXT and Markdown exports
+## Audio Studio
 
-### Audio Recording Studio
+- Digital browser-tab audio recording; no microphone permission requested.
+- MP3, WAV, WebM/Opus and M4A/AAC output (native codec availability varies).
+- Manual or timed recording, pause/resume, live signal monitoring and automatic saving.
+- Custom media player with a decoded audio waveform and local branded preview artwork.
 
-- Direct digital browser-tab audio recording
-- Optional microphone recording
-- Combined browser audio and microphone recording
-- Automatic recording duration limits
-- Manual recording mode
-- Pause, resume and stop controls
-- Live audio monitoring
-- WebM, WAV and MP3 output options
+## Video Studio
 
-### Video Recording Studio
+- Browser-tab video and digital audio capture in MP4 or WebM, where supported.
+- Configurable resolution, frame rate and quality, with actual capture capabilities reported.
+- Full-page auto-scroll video: real-time page recording with adjustable speed, intro/outro holds, progress, synchronized pause/resume and restoration of the page.
+- Automatic saving and local recovery of retained recordings when saving fails.
 
-- Browser-tab video and audio recording
-- Desktop screen recording
-- Application window recording
-- Configurable video quality and frame rates
-- Automatic and manual recording durations
+## Three synchronized interfaces
 
-### Intelligent File Management
+| Interface | Purpose |
+| --- | --- |
+| Quick Popup | Fast toolbar capture and recording |
+| Native Chrome Side Panel | Persistent browsing and recording controls |
+| Full Studio | Expanded capture, recording and history workspace |
 
-- Automatic URL-based filenames
-- Unique date and timestamp identification
-- Direct saving to Downloads
-- Capture and recording history
-- Recording previews
-- Configurable export settings
+The interfaces share one recording engine, settings, themes and history. Closing a controller does not itself stop an active recording.
 
-### Premium User Experience
+## Privacy by design
 
-- Futuristic neon interface
-- Custom CopyBots® robot mascot
-- Professional icon system
-- Light and dark themes
-- Compact extension popup
-- Browser side panel
-- Full Capture and Recording Studio
+The release candidate is designed for local processing: no accounts, telemetry, advertising, remote encoding or cloud processing. Media is staged locally, and Chrome manages downloads. Website access is used for user-initiated capture and extraction. Record only material you are authorized to capture.
 
-## Privacy by Design
+## Compatibility and testing
 
-CopyBots® Snapper is being designed around local processing, user-controlled recordings and transparent permissions.
+- Manifest V3; declared minimum Chrome 116, with the optional in-app popup-opening control requiring Chrome 127 or later.
+- Developer reports 31 passing unit tests and acceptance runs with Chrome for Testing 158.
+- The owner reports successful manual installation and auto-scroll recording in standard Chrome.
+- Older Chrome versions, some high-resolution/long-duration presets and certain recovery scenarios remain unqualified.
+- Microphone recording, desktop/window recording, webcam capture, cloud sync and PDF/DOCX export are not included in this release candidate.
 
-No mandatory account.  
-No mandatory cloud processing.  
-No subscription required for the planned core local functionality.
+## Installation and licensing
 
-## Release Status
+Once published, the installable ZIP will be available under [GitHub Releases](https://github.com/Copybots-Dev/CopyBots-Snapper/releases). Extract the ZIP to a permanent folder, open `chrome://extensions`, enable Developer mode and select **Load unpacked**. A Chrome Web Store listing is not currently announced.
 
-Version 2.0.0 is currently undergoing development. Installation packages and source files will be published following implementation, functional testing and final approval.
+The intended distribution model is source-available freeware, not OSI-approved open source. Final license and branding notices will accompany the approved release. The bundled MP3 encoder is separately licensed under LGPL-3.0.
 
-Watch this repository for future development updates and official release announcements.
+## Support
+
+Use [GitHub Issues](https://github.com/Copybots-Dev/CopyBots-Snapper/issues) for non-sensitive bug reports and feature requests. Never include credentials, private browsing data or personal recordings. Do not disclose exploitable vulnerabilities in public issues.
 
 ---
 
-**CopyBots® Snapper**
-
-Developed by CopyBots
-
-Website: [https://copybots.com](https://copybots.com)
-
-© 2026 CopyBots. All rights reserved.
+**Developed by CopyBots**  
+[copybots.com](https://copybots.com)
