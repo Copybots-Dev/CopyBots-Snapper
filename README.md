@@ -6,11 +6,15 @@
 
 CopyBots Snapper is a local-first Chrome extension for screenshots, webpage content extraction, digital tab audio and video recording. Designed for creators, developers, researchers and productivity professionals, it brings three synchronized interfaces together in one capture studio.
 
-## Version 2.0.2 — Release candidate
+## Version 2.0.2 — Official public release
 
-The rebuilt extension has completed its developer acceptance tests and owner manual testing of installation and auto-scroll video. The owner-approved license and final branding are in place; publication of the downloadable release and complete source tree is pending.
+The rebuilt extension has completed its developer acceptance tests and owner manual testing of installation and auto-scroll video. The official v2.0.2 release is published with the owner-approved license and final branding.
 
-**Download the official installation package from [GitHub Releases](https://github.com/Copybots-Dev/CopyBots-Snapper/releases) once v2.0.2 is published.** The complete source tree is being prepared for import.
+**[Download CopyBots Snapper v2.0.2](https://github.com/Copybots-Dev/CopyBots-Snapper/releases/download/v2.0.2/CopyBots-Snapper-v2.0.2.zip)**
+
+[Complete source package](https://github.com/Copybots-Dev/CopyBots-Snapper/releases/download/v2.0.2/CopyBots-Snapper-v2.0.2-source.zip) · [SHA-256 checksums](https://github.com/Copybots-Dev/CopyBots-Snapper/releases/download/v2.0.2/SHA256SUMS.txt) · [Release notes and all assets](https://github.com/Copybots-Dev/CopyBots-Snapper/releases/tag/v2.0.2)
+
+The complete source is provided in the attached source archive; the repository tree is currently a documentation and metadata snapshot. Use the named source archive rather than GitHub's automatically generated Source code archives.
 
 ## Capture Studio
 
@@ -45,7 +49,7 @@ The interfaces share one recording engine, settings, themes and history. Closing
 
 ## Privacy by design
 
-The release candidate is designed for local processing: no accounts, telemetry, advertising, remote encoding or cloud processing. Media is staged locally, and Chrome manages downloads. Website access is used for user-initiated capture and extraction. Record only material you are authorized to capture.
+The extension is designed for local processing: no accounts, telemetry, advertising, remote encoding or cloud processing. Media is staged locally, and Chrome manages downloads. Website access is used for user-initiated capture and extraction. Record only material you are authorized to capture.
 
 ## Compatibility and testing
 
@@ -53,11 +57,11 @@ The release candidate is designed for local processing: no accounts, telemetry, 
 - Developer reports 31 passing unit tests and acceptance runs with Chrome for Testing 158.
 - The owner reports successful manual installation and auto-scroll recording in standard Chrome.
 - Older Chrome versions, some high-resolution/long-duration presets and certain recovery scenarios remain unqualified.
-- Microphone recording, desktop/window recording, webcam capture, cloud sync and PDF/DOCX export are not included in this release candidate.
+- Microphone recording, desktop/window recording, webcam capture, cloud sync and PDF/DOCX export are not included in this release.
 
 ## Installation and licensing
 
-Once published, the installable ZIP will be available under [GitHub Releases](https://github.com/Copybots-Dev/CopyBots-Snapper/releases). Extract the ZIP to a permanent folder, open `chrome://extensions`, enable Developer mode and select **Load unpacked**. A Chrome Web Store listing is not currently announced.
+The installable ZIP is available under [GitHub Releases](https://github.com/Copybots-Dev/CopyBots-Snapper/releases). Extract the ZIP to a permanent folder, open `chrome://extensions`, enable Developer mode and select **Load unpacked**. A Chrome Web Store listing is not currently announced.
 
 The distribution model is **source-available freeware**, not OSI-approved open source, under the owner-approved **CopyBots Free Distribution & Brand Protection License v1.0** in this repository. Free personal and internal business use, inspection, modification and free rebranded redistribution are permitted; commercial resale of the software is prohibited. Copyright is owned by CopyBots; no registered trademark is claimed. The bundled MP3 encoder is separately licensed under LGPL-3.0 with complete corresponding source. Output files you lawfully create may be used commercially. See [LICENSE](LICENSE) and [TRADEMARKS.md](TRADEMARKS.md).
 
