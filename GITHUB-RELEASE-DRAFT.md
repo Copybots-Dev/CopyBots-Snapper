@@ -33,7 +33,7 @@ No accounts, telemetry, analytics, remote uploads or remote conversion. All capt
 
 ### Known limitations
 
-Not every advertised setting/path was automated. 2/3-minute stops, 1440p/4K, 24 fps, MP4 60 fps, Save As, forced/interrupted download retry, restart-during-save, inner scroll containers and some interface-specific capture controls remain untested. Microphone, screen/window picker and PDF/DOCX are not implemented. See `TEST-REPORT.md`, `FEATURE-PARITY.md` and `FINAL-RELEASE-AUDIT.md`.
+Not every advertised setting/path was automated. 2/3-minute stops, 1440p/4K, 24 fps, MP4 60 fps, Save As and some interface-specific capture controls remain untested. Inner scroll-container mode is not shipped. Specific forced/interrupted download retry and worker-restart-during-save scenarios passed; not every recovery timing was tested. Microphone, screen/window picker and PDF/DOCX are not implemented. See `TEST-REPORT.md`, `FEATURE-PARITY.md` and `FINAL-RELEASE-AUDIT.md`.
 
 ### License
 
